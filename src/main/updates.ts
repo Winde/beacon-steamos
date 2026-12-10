@@ -20,7 +20,7 @@ import type { ReleaseNote, UpdateInfo } from '@shared/types'
  * running file, a checksum, and an atomic rename over it. The same asset names
  * as packaging/install.sh: Beacon-<version>-x86_64.AppImage + SHA256SUMS.txt.
  */
-export const RELEASES_REPO = 'Winde/beacon-linux'
+export const RELEASES_REPO = 'Winde/beacon-steamos'
 export const RELEASES_PAGE = `https://github.com/${RELEASES_REPO}/releases`
 const LATEST_RELEASE_API = `https://api.github.com/repos/${RELEASES_REPO}/releases/latest`
 const RELEASES_API = `https://api.github.com/repos/${RELEASES_REPO}/releases?per_page=100`

@@ -52,7 +52,7 @@ function bodyResponse(body: Uint8Array): UpdateResponse {
 }
 
 function releasePayload(version: string): unknown {
-  const base = `https://github.com/Winde/beacon-linux/releases/download/v${version}`
+  const base = `https://github.com/Winde/beacon-steamos/releases/download/v${version}`
   const name = appImageName(version)
   return {
     tag_name: `v${version}`,
